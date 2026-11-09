@@ -4,7 +4,7 @@ function Contact() {
   return (
     <div style={{ fontFamily: "Arial, sans-serif", color: "#333", padding: "3rem 1rem", maxWidth: "600px", margin: "0 auto" }}>
       <div style={{ textAlign: "center", marginBottom: "2.5rem" }}>
-        <h2 style={{ fontSize: "2.2rem", color: "#1e3c72", marginBottom: "0.5rem" }}>
+        <h2 style={{ fontSize: "2.2rem", color: "#36292c", marginBottom: "0.5rem" }}>
           Ponte en Contacto
         </h2>
         <p style={{ color: "#666", fontSize: "1.05rem" }}>
@@ -54,7 +54,7 @@ function Contact() {
 
         <button 
           type="submit"
-          style={{ width: "100%", backgroundColor: "#1e3c72", color: "white", padding: "0.9rem", border: "none", borderRadius: "6px", fontSize: "1rem", fontWeight: "bold", cursor: "pointer", transition: "background 0.2s" }}
+          style={{ width: "100%", backgroundColor: "#d6254b", color: "white", padding: "0.9rem", border: "none", borderRadius: "6px", fontSize: "1rem", fontWeight: "bold", cursor: "pointer", transition: "background 0.2s" }}
         >
           Enviar Mensaje
         </button>

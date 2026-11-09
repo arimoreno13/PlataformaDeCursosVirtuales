@@ -3,18 +3,18 @@ import { Link } from "react-router-dom";
 
 function Home() {
   return (
-    <div style={{ fontFamily: "Arial, sans-serif", color: "#333" }}>
+    <div style={{ fontFamily: "Arial, sans-serif", color: "#20201d" }}>
       {/* Sección Principal (Hero) */}
       <header
         style={{
-          background: "linear-gradient(135deg, #2b6e5e 0%, #2a5298 100%)",
+          background: "linear-gradient(135deg, #301c16 0%, #b3247c 100%)",
           color: "white",
           textAlign: "center",
           padding: "5rem 2rem",
         }}
       >
         <h1 style={{ fontSize: "2.8rem", marginBottom: "1.2rem", lineHeight: "1.2" }}>
-          Impulsa tu futuro profesional con <span style={{ color: "#00d2ff" }}>EduOnline</span>
+          Impulsa tu futuro profesional con <span style={{ color: "#ec88ba" }}>EduOnline</span>
         </h1>
         <p style={{ fontSize: "1.2rem", maxWidth: "650px", margin: "0 auto 2rem auto", opacity: "0.9" }}>
           Accede a nuestros cursos virtuales especializados. Aprende a tu propio ritmo desde cualquier lugar.
@@ -23,8 +23,8 @@ function Home() {
           <Link
             to="/courses"
             style={{
-              backgroundColor: "#00d2ff",
-              color: "#1e3c72",
+              backgroundColor: "#ac4a57",
+              color: "#f7f3f5",
               padding: "0.8rem 1.8rem",
               borderRadius: "25px",
               textDecoration: "none",
@@ -39,7 +39,7 @@ function Home() {
 
       {/* Sección de Características */}
       <section style={{ maxWidth: "1000px", margin: "4rem auto", padding: "0 1.5rem", textAlign: "center" }}>
-        <h2 style={{ fontSize: "2rem", marginBottom: "2.5rem", color: "#1e3c72" }}>
+        <h2 style={{ fontSize: "2rem", marginBottom: "2.5rem", color: "#440e29" }}>
           ¿Por qué estudiar con nosotros?
         </h2>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "2rem" }}>
