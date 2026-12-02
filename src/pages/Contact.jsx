@@ -11,7 +11,7 @@ function Contact() {
           ¿Tienes dudas sobre los cursos? Escríbenos y te responderemos lo antes posible.
         </p>
       </div>
-
+      {/* al enviar el mensaje */}
       <form 
         onSubmit={(e) => { e.preventDefault(); alert("¡Mensaje enviado con éxito!"); }}
         style={{ background: "white", padding: "2.5rem", borderRadius: "12px", boxShadow: "0 4px 12px rgba(0, 0, 0, 0.05)", border: "1px solid #e9ecef" }}

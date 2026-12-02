@@ -11,7 +11,7 @@ function CourseCard({ course }) {
         <span className={styles.category}>{course.category}</span>
         <div className={styles.footer}>
           <span className={styles.price}>${course.price}</span>
-          <button className={styles.button}>Ver Curso</button>
+          <button className={styles.button}>ver curso</button>
         </div>
       </div>
     </div>
